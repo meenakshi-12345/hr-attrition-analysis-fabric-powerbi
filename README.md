@@ -89,7 +89,7 @@ Salary data is sensitive, so I applied **column-level security** to restrict acc
 
 > 📸 **SCREENSHOT 5: Column-level security.** 
 
-<img width="1365" height="727" alt="column_level_security" src="https://github.com/user-attachments/assets/f9af25f0-b631-4ab8-8d13-c10e744c6e8d" />
+<img width="1365" height="626" alt="column_level_security" src="https://github.com/user-attachments/assets/c40d76e2-78ab-4b22-91b1-116cb3dde75f" />
 
 
 ---
